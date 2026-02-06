@@ -1,2 +1,5 @@
-uno
-otra línea
+<<<<<<< HEAD
+
+=======
+otra línea uno
+>>>>>>> feature1
